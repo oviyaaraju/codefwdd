@@ -1,0 +1,93 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    text-align: center;
+}
+
+h1 {
+    background-color: #004080;
+    color: white;
+    padding: 15px;
+}
+
+h2 {
+    color: #004080;
+}
+
+img, video {
+    margin: 10px;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: #004080;
+    color: white;
+    padding: 10px;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ABC Software Company</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Welcome to ABC Software Company</h1>
+
+    <p>Your trusted partner in software solutions.</p>
+
+    <hr>
+
+    <h2>About Us</h2>
+
+    <p>
+        We develop custom websites, and mobile
+        application to help business grow.
+    </p>
+
+    <img src="team.jpg" alt="Our team" width="400">
+
+    <hr>
+
+    <h2>Our Services</h2>
+
+    <ul>
+        <li>Web Development</li>
+        <li>Mobile App Development</li>
+        <li>Cloud Software Solutions</li>
+    </ul>
+
+    <img src="services.jpg" alt="Services" width="400">
+
+    <hr>
+
+    <h2>Watch Our Company Intro</h2>
+
+    <video width="400" controls>
+        <source src="company.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+
+    <hr>
+
+    <h2>Contact Us</h2>
+
+    <p>Email: info@abcsoftware.com</p>
+
+    <p>Phone: +1 234 567 890</p>
+
+    <hr>
+
+    <footer>
+        <p>
+            © 2025 ABC Software Company.
+            All rights reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
